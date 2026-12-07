@@ -1,0 +1,52 @@
+{
+  "qdrant": {
+    "engine": "qd-int8",
+    "build": {},
+    "metrics": {
+      "load_s": 5.1,
+      "build_s": 7.1,
+      "disk_mb": 755.0,
+      "live_rows": 95000,
+      "indexed": 95000,
+      "segments": 2,
+      "status": "green",
+      "mem_mb": 624.8
+    },
+    "ts": "2026-12-07 16:56:27"
+  },
+  "faiss": {
+    "engine": "faiss-ivfpq",
+    "build": {
+      "nlist": "300",
+      "m": "48"
+    },
+    "metrics": {
+      "load_s": 0.0,
+      "build_s": 6.3,
+      "plan_uses_index": true,
+      "index_mb": 6.0,
+      "refine_mb": 278.3,
+      "file_mb": 285.0,
+      "live_rows": 95000,
+      "dead_rows": 0,
+      "code_bytes": 48,
+      "mem_mb": null
+    },
+    "ts": "2026-12-07 17:15:43"
+  },
+  "pg": {
+    "engine": "pg-hnsw",
+    "build": {},
+    "metrics": {
+      "load_s": 0.0,
+      "build_s": 57.1,
+      "plan_uses_index": true,
+      "table_mb": 380.8,
+      "index_mb": 371.1,
+      "live_rows": 95000,
+      "dead_rows": 0,
+      "mem_mb": 971.0
+    },
+    "ts": "2026-12-07 17:27:32"
+  }
+}
