@@ -1,0 +1,2 @@
+ts,team,engine,build,params,qps,p99_ms,recall,ghosts,write_ratio,mem_mb,size_mb,slo_met,failed,score,insert_lag_p99_s,erasure_lag_p99_s
+2026-12-07 17:49:45,hv2A202603771,qd-int8,,ef=64,5853.2,11.34,0.9533,0,0.996,427.2,755.0,True,,5853.2,0.131,0.125
